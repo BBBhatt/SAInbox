@@ -1,22 +1,3 @@
-# SAInbox
-
-**A self-hosted mail server for schools, colleges, hospitals and small organisations.**
-It runs on a Windows server you already own: internal mail never leaves the building, it
-keeps working when the internet line is down, and there is no monthly charge per mailbox.
-
-Website: **https://sainbox.in/**  ·  Documentation and licences: **info@sainbox.in**
-
-This repository holds the **documentation and operations toolkit** for the system — the
-health check, the weekly checklist and the outage runbook. The installer and the database
-scripts are supplied under licence, not published here.
-
-- [Health check for Windows](check/Check-MailServerHealth.ps1) — one command: service, ports, database, disk, log
-- [Weekly and monthly checklist](docs/mail-server-checklist.md)
-- [What to do when mail stops](docs/outage-runbook.md)
-
----
-
-
 # SAInbox operations toolkit
 
 Small, safe scripts for the person who has to keep a **self-hosted mail server on Windows**
